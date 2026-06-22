@@ -1,0 +1,23 @@
+html,body{
+  background:#07ACFF;
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img{
+  width: 150px;
+  height:150px;
+  mix-blend-mode: multiply;
+}
+
+div{
+  margin:10px;
+}
+
+
+button{
+  background-color: rgb(245, 129, 13);
+  border-radius:10px;
+  border:1px solid rgb(245, 129, 13);
+}
